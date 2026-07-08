@@ -1,0 +1,35 @@
+
+=== SISTEMA DE CLASIFICACI?N Y DISTRIBUCI?N DE FLORES ===
+1. Registrar flor
+2. Listar flores
+3. Crear lote con flores registradas
+4. Listar lotes clasificados
+5. Salir
+Seleccione una opci?n: F001 | Rosa | Rojo | 75.0 cm | apertura 50% | da?os: No
+F002 | Rosa | Blanco | 72.0 cm | apertura 45% | da?os: No
+F003 | Clavel | Rosado | 42.0 cm | apertura 60% | da?os: No
+F004 | Gypsophila | Blanco | 30.0 cm | apertura 70% | da?os: S?
+
+=== SISTEMA DE CLASIFICACI?N Y DISTRIBUCI?N DE FLORES ===
+1. Registrar flor
+2. Listar flores
+3. Crear lote con flores registradas
+4. Listar lotes clasificados
+5. Salir
+Seleccione una opci?n: C?digo del lote: Ingrese c?digos de flores separados por coma: Lote creado y clasificado: Lote L001 | fecha: 2026-05-27 | flores: 2 | calidad: PREMIUM | destino: UNION_EUROPEA | precio estimado: $1.93
+
+=== SISTEMA DE CLASIFICACI?N Y DISTRIBUCI?N DE FLORES ===
+1. Registrar flor
+2. Listar flores
+3. Crear lote con flores registradas
+4. Listar lotes clasificados
+5. Salir
+Seleccione una opci?n: Lote L001 | fecha: 2026-05-27 | flores: 2 | calidad: PREMIUM | destino: UNION_EUROPEA | precio estimado: $1.93
+
+=== SISTEMA DE CLASIFICACI?N Y DISTRIBUCI?N DE FLORES ===
+1. Registrar flor
+2. Listar flores
+3. Crear lote con flores registradas
+4. Listar lotes clasificados
+5. Salir
+Seleccione una opci?n: Sistema finalizado correctamente.
